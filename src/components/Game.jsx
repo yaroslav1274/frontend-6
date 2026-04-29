@@ -5,7 +5,6 @@ const Game = () => {
   const [history, setHistory] = useState([Array(9).fill(null)]);
   const [currentMove, setCurrentMove] = useState(0);
   
-  // Використовуємо localStorage, щоб записувати кількість перемог [cite: 42]
   const [stats, setStats] = useState(() => {
     const savedStats = localStorage.getItem('ticTacToeStats');
     return savedStats ? JSON.parse(savedStats) : { xWins: 0, oWins: 0, draws: 0 };

@@ -3,7 +3,6 @@ import Square from './Square';
 const Board = ({ xIsNext, squares, onPlay }) => {
   const { winner, winningLine, isDraw } = calculateWinner(squares);
   
-  
   let status;
   if (winner) {
     status = `Переможець: ${winner}`;
