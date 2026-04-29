@@ -42,7 +42,7 @@ const Game = () => {
   };
 
   useEffect(() => {
-    localStorage.setItem('ticTacToeStats', JSON.stringify(stats)); // Збереження даних між перезавантаженнями сторінки [cite: 10]
+    localStorage.setItem('ticTacToeStats', JSON.stringify(stats));
   }, [stats]);
 
   const resetGame = () => {
